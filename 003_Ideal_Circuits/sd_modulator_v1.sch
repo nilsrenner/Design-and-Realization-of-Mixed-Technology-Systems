@@ -2,50 +2,20 @@ v {xschem version=3.4.8RC file_version=1.3}
 G {}
 K {}
 V {}
-S {}
+S {
+}
 F {}
 E {}
-N -240 260 -230 260 {lab=#net1}
-N -130 210 80 210 {lab=#net2}
-N -190 210 -130 210 {lab=#net2}
-N -190 270 -190 380 {lab=0}
-N -240 160 -220 160 {lab=#net1}
-N -160 160 -130 160 {lab=#net2}
-N -270 220 -230 220 {lab=0}
-N -270 220 -270 380 {lab=0}
-N -630 260 -510 260 {lab=#net3}
-N -510 260 -510 310 {lab=#net3}
-N -750 260 -750 310 {lab=#net4}
-N -240 160 -240 260 {lab=#net1}
-N -130 160 -130 210 {lab=#net2}
-N -1030 260 -920 260 {lab=vin}
-N -750 260 -690 260 {lab=#net4}
-N -390 260 -240 260 {lab=#net1}
-N -510 260 -450 260 {lab=#net3}
-N -860 260 -750 260 {lab=#net4}
-N -510 370 -510 380 {lab=0}
-N 760 210 770 210 {lab=#net5}
-N 870 160 970 160 {lab=out}
-N 810 160 870 160 {lab=out}
-N 810 220 810 330 {lab=0}
-N 760 110 780 110 {lab=#net5}
-N 840 110 870 110 {lab=out}
-N 730 170 770 170 {lab=0}
-N 730 170 730 330 {lab=0}
-N 370 210 490 210 {lab=#net6}
-N 490 210 490 260 {lab=#net6}
-N 250 210 250 260 {lab=#net7}
-N 760 110 760 210 {lab=#net5}
-N 870 110 870 160 {lab=out}
-N 250 210 310 210 {lab=#net7}
-N 610 210 760 210 {lab=#net5}
-N 490 210 550 210 {lab=#net6}
-N 140 210 250 210 {lab=#net7}
-N 490 320 490 330 {lab=0}
-N -750 370 -750 600 {lab=v_back}
-N 250 600 970 600 {lab=v_back}
-N 250 320 250 600 {lab=v_back}
-N -750 600 250 600 {lab=v_back}
+L 4 -1040 360 -1020 360 {}
+L 4 -1020 280 -1020 440 {}
+B 5 -1022.5 357.5 -1017.5 362.5 {name=vout dir=out}
+N -270 250 -150 250 {lab=#net1}
+N -150 250 -150 300 {lab=#net1}
+N -390 250 -390 300 {lab=#net2}
+N -390 250 -330 250 {lab=#net2}
+N -150 250 -90 250 {lab=#net1}
+N -500 250 -390 250 {lab=#net2}
+N -150 360 -150 390 {lab=Vcm}
 N -1190 -70 -1180 -70 {lab=Vin}
 N -1180 -70 -1180 -60 {lab=Vin}
 N -1180 0 -1180 10 {lab=GND}
@@ -56,12 +26,6 @@ N -1000 0 -1000 10 {lab=GND}
 N -900 0 -900 20 {lab=GND}
 N -790 0 -790 20 {lab=GND}
 N -700 0 -700 20 {lab=GND}
-N -570 -170 -570 -150 {lab=GND}
-N -200 -180 -200 -160 {lab=GND}
-N -210 -250 -200 -250 {lab=phi2}
-N -200 -250 -200 -240 {lab=phi2}
-N -580 -240 -570 -240 {lab=phi1}
-N -570 -240 -570 -230 {lab=phi1}
 N -710 -70 -700 -70 {lab=Vcm}
 N -700 -70 -700 -60 {lab=Vcm}
 N -800 -70 -790 -70 {lab=Vdd}
@@ -71,88 +35,88 @@ N -900 -70 -900 -60 {lab=Vref}
 N -1010 -80 -1000 -80 {lab=trip}
 N -1000 -80 -1000 -70 {lab=trip}
 N -1060 -60 -1040 -60 {lab=Vdd}
+N -370 -250 -300 -250 {lab=phi2}
+N -370 -190 -300 -190 {lab=phi1}
+N -450 -160 -450 -140 {lab=GND}
+N -1240 360 -1240 380 {lab=#net3}
+N -1020 340 -1020 360 {lab=#net4}
+N -1020 360 -1020 380 {lab=#net4}
+N -1020 220 -1020 280 {lab=diff}
+N -860 220 -820 220 {lab=diff}
+N -860 140 -720 140 {lab=diff}
+N -860 140 -860 220 {lab=diff}
+N -1020 220 -860 220 {lab=diff}
+N 260 280 340 280 {lab=#net5}
+N 200 170 260 170 {lab=#net5}
+N 260 170 260 280 {lab=#net5}
+N 220 280 260 280 {lab=#net5}
+N 620 310 640 310 {lab=Comp}
+N 580 310 620 310 {lab=Comp}
+N -1240 520 -390 520 {lab=Vfb}
+N -1240 440 -1240 520 {lab=Vfb}
+N -1270 250 -1240 250 {lab=Vin}
+N -1240 250 -1240 280 {lab=Vin}
+N -890 280 -820 280 {lab=Vcm}
+N 300 340 340 340 {lab=Vcm}
+N -1020 440 -1020 470 {lab=Vcm}
+N -1040 470 -1020 470 {lab=Vcm}
+N -1300 310 -1280 310 {lab=phi1}
+N -1300 330 -1280 330 {lab=trip}
+N -1300 410 -1280 410 {lab=phi2}
+N -1300 430 -1280 430 {lab=trip}
+N -1240 360 -1160 360 {lab=#net3}
+N -1240 340 -1240 360 {lab=#net3}
+N -1100 360 -1020 360 {lab=#net4}
+N -1070 330 -1060 330 {lab=trip}
+N -1070 310 -1060 310 {lab=phi2}
+N -1070 410 -1060 410 {lab=phi1}
+N -1070 430 -1060 430 {lab=trip}
+N 428 200 428 230 {lab=Vdd}
+N 428 390 428 430 {lab=phi1}
+N 420 430 428 430 {lab=phi1}
+N 710 310 740 310 {lab=out}
+N 670 340 670 350 {lab=GND}
+N 660 260 670 260 {lab=Vdd}
+N 670 260 670 280 {lab=Vdd}
+N -390 520 -270 520 {lab=Vfb}
+N 620 280 620 310 {lab=Comp}
+N -600 250 -560 250 {lab=Vint}
+N -660 140 -600 140 {lab=Vint}
+N -600 140 -600 250 {lab=Vint}
+N -640 250 -600 250 {lab=Vint}
+N -390 360 -390 520 {lab=Vfb}
+N -230 550 -230 570 {lab=GND}
+N -230 470 -230 490 {lab=Vref}
+N -30 250 40 250 {lab=#net6}
+N 40 170 40 250 {lab=#net6}
+N 40 170 140 170 {lab=#net6}
+N 10 310 10 370 {lab=Vcm}
+N 10 310 40 310 {lab=Vcm}
+N -200 520 580 520 {lab=Comp}
+N 580 310 580 520 {lab=Comp}
+N 520 310 580 310 {lab=Comp}
 C {bindkeys_cheatsheet.sym} -260 -500 0 0 {}
-C {title.sym} -1010 1090 0 0 {name=Top Level Testbench author="Albinger, Renner"}
-C {lab_pin.sym} -1030 260 0 0 {name=p1 sig_type=std_logic lab=vin}
-C {capa.sym} -190 160 3 0 {name=C1
+C {title.sym} -1260 740 0 0 {name=Top Level Testbench author="Albinger, Renner"}
+C {capa.sym} -300 250 3 0 {name=C3
 m=1
-value=C
+value=\{C1\}
 footprint=1206
 device="ceramic capacitor"}
-C {vcvs.sym} -190 240 0 0 {name=E2 value=1e6}
-C {gnd.sym} -190 380 0 0 {name=l2 lab=0}
-C {gnd.sym} -270 380 0 0 {name=l1 lab=0}
-C {capa.sym} -660 260 3 0 {name=C2
-m=1
-value=C
-footprint=1206
-device="ceramic capacitor"}
-C {gnd.sym} -510 380 0 0 {name=l4 lab=0}
-C {capa.sym} 810 110 3 0 {name=C3
-m=1
-value=C
-footprint=1206
-device="ceramic capacitor"}
-C {vcvs.sym} 810 190 0 0 {name=E1 value=1e6}
-C {lab_pin.sym} 970 160 0 1 {name=p5 sig_type=std_logic lab=out
-}
-C {gnd.sym} 810 330 0 0 {name=l5 lab=0}
-C {gnd.sym} 730 330 0 0 {name=l6 lab=0}
-C {capa.sym} 340 210 3 0 {name=C4
-m=1
-value=C
-footprint=1206
-device="ceramic capacitor"}
-C {gnd.sym} 490 330 0 0 {name=l7 lab=0}
-C {switch_ngspice.sym} -890 260 3 0 {name=S1 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} -750 340 0 0 {name=S3 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} 110 210 3 0 {name=S5 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} 580 210 3 0 {name=S6 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} -420 260 3 0 {name=S2 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} -510 340 0 0 {name=S4 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} 250 290 0 0 {name=S7 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {switch_ngspice.sym} 490 290 0 0 {name=S8 model=SW1
-device_model=".MODEL SW1 SW 
-+ VT=0.9 VH=0.01
-+ RON=0.01 ROFF=10G "}
-C {lab_pin.sym} 970 600 0 1 {name=p3 sig_type=std_logic lab=v_back
-
-}
-C {lab_pin.sym} -790 340 0 0 {name=p4 sig_type=std_logic lab=phi2
-}
-C {lab_pin.sym} -550 340 0 0 {name=p6 sig_type=std_logic lab=phi1
-}
-C {lab_pin.sym} -420 300 3 0 {name=p7 sig_type=std_logic lab=phi2
-}
+C {switch_ngspice.sym} -530 250 3 0 {name=S5 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {switch_ngspice.sym} -60 250 3 0 {name=S6 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {switch_ngspice.sym} -390 330 0 0 {name=S7 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {switch_ngspice.sym} -150 330 0 0 {name=S8 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
 C {vsource.sym} -1180 -30 0 0 {name=Vin1 
-value="SINE(1.5 1.4 1k)" 
+*value= "PULSE(0 3 0NS 2NS 2NS 5US 10US)"
+value="SINE(1.5 3 1k)" 
 savecurrent=false}
 C {vsource.sym} -900 -30 0 0 {name=Vref value=\{Vref\} savecurrent=false}
 C {vsource.sym} -790 -30 0 0 {name=Vdd value=\{Vdd\} savecurrent=false}
 C {vsource.sym} -700 -30 0 0 {name=Vcm value=\{Vcm\} savecurrent=false}
-C {vsource.sym} -570 -200 0 0 {name=Vphi1 value="PULSE(0V 3V 0ns 0.1ns 0.1ns 0.4us 1us)" savecurrent=false}
-C {vsource.sym} -200 -210 0 0 {name=Vphi2 value="PULSE(0V 3V 0.5us 0.1ns 0.1ns 0.4us 1us)" savecurrent=false}
 C {vcvs.sym} -1000 -40 0 0 {name=Etrip value=\{Etrip\}}
 C {lab_wire.sym} -1190 -70 0 0 {name=p8 sig_type=std_logic lab=Vin}
 C {gnd.sym} -1180 10 0 0 {name=l8 lab=GND}
@@ -160,58 +124,103 @@ C {gnd.sym} -1000 10 0 0 {name=l9 lab=GND}
 C {gnd.sym} -900 20 0 0 {name=l10 lab=GND}
 C {gnd.sym} -790 20 0 0 {name=l11 lab=GND}
 C {gnd.sym} -700 20 0 0 {name=l12 lab=GND}
-C {gnd.sym} -570 -150 0 0 {name=l13 lab=GND}
-C {gnd.sym} -200 -160 0 0 {name=l14 lab=GND}
 C {lab_wire.sym} -1010 -80 0 0 {name=p19 sig_type=std_logic lab=trip}
 C {lab_wire.sym} -910 -70 0 0 {name=p21 sig_type=std_logic lab=Vref}
 C {lab_wire.sym} -800 -70 0 0 {name=p22 sig_type=std_logic lab=Vdd}
 C {lab_wire.sym} -710 -70 0 0 {name=p23 sig_type=std_logic lab=Vcm}
-C {lab_wire.sym} -580 -240 0 0 {name=p24 sig_type=std_logic lab=phi1}
-C {lab_wire.sym} -210 -250 0 0 {name=p25 sig_type=std_logic lab=phi2}
+C {lab_wire.sym} -300 -250 2 0 {name=p25 sig_type=std_logic lab=phi2}
 C {lab_wire.sym} -1060 -60 0 0 {name=p26 sig_type=std_logic lab=Vdd}
-C {lab_pin.sym} -890 300 3 0 {name=p9 sig_type=std_logic lab=phi1
-}
-C {lab_pin.sym} -790 360 0 0 {name=p11 sig_type=std_logic lab=trip
+C {lab_pin.sym} -40 290 3 0 {name=p14 sig_type=std_logic lab=trip
 
 }
-C {lab_pin.sym} -550 360 0 0 {name=p10 sig_type=std_logic lab=trip
+C {lab_pin.sym} -510 290 3 0 {name=p15 sig_type=std_logic lab=trip
 
 }
-C {lab_pin.sym} -870 300 3 0 {name=p12 sig_type=std_logic lab=trip
+C {lab_pin.sym} -430 350 0 0 {name=p16 sig_type=std_logic lab=trip
 
 }
-C {lab_pin.sym} -400 300 3 0 {name=p13 sig_type=std_logic lab=trip
+C {lab_pin.sym} -190 350 0 0 {name=p17 sig_type=std_logic lab=trip
 
 }
-C {lab_pin.sym} 600 250 3 0 {name=p14 sig_type=std_logic lab=trip
-
+C {lab_pin.sym} -190 330 0 0 {name=p18 sig_type=std_logic lab=phi1
 }
-C {lab_pin.sym} 130 250 3 0 {name=p15 sig_type=std_logic lab=trip
-
+C {lab_pin.sym} -530 290 3 0 {name=p20 sig_type=std_logic lab=phi1
 }
-C {lab_pin.sym} 210 310 0 0 {name=p16 sig_type=std_logic lab=trip
-
+C {lab_pin.sym} -60 290 3 0 {name=p27 sig_type=std_logic lab=phi2
 }
-C {lab_pin.sym} 450 310 0 0 {name=p17 sig_type=std_logic lab=trip
-
+C {lab_pin.sym} -430 330 0 0 {name=p28 sig_type=std_logic lab=phi2
 }
-C {lab_pin.sym} 450 290 0 0 {name=p18 sig_type=std_logic lab=phi1
+C {003_Ideal_Circuits/clock_tree_v1.sym} -450 -220 0 0 {name=x1}
+C {lab_wire.sym} -300 -190 2 0 {name=p24 sig_type=std_logic lab=phi1}
+C {gnd.sym} -450 -140 0 0 {name=l3 lab=GND}
+C {lab_wire.sym} -150 390 0 0 {name=p35 sig_type=std_logic lab=Vcm}
+C {switch_ngspice.sym} -1240 310 0 0 {name=S9 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {switch_ngspice.sym} -1020 310 0 0 {name=S10 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {switch_ngspice.sym} -1020 410 0 0 {name=S11 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {capa.sym} -690 140 3 1 {name=C5
+m=1
+value=\{C2\}
+footprint=1206
+device="ceramic capacitor"}
+C {lab_wire.sym} -1270 250 0 0 {name=p40 sig_type=std_logic lab=Vin}
+C {lab_wire.sym} -890 220 0 0 {name=p41 sig_type=std_logic lab=diff}
+C {lab_wire.sym} -890 280 0 0 {name=p42 sig_type=std_logic lab=Vcm}
+C {lab_wire.sym} -600 140 1 0 {name=p43 sig_type=std_logic lab=Vint}
+C {lab_wire.sym} 300 340 0 0 {name=p44 sig_type=std_logic lab=Vcm
 }
-C {lab_pin.sym} 110 250 3 0 {name=p20 sig_type=std_logic lab=phi1
-}
-C {lab_pin.sym} 580 250 3 0 {name=p27 sig_type=std_logic lab=phi2
-}
-C {lab_pin.sym} 210 290 0 0 {name=p28 sig_type=std_logic lab=phi2
-}
-C {code_shown.sym} -1648 -529 0 0 {name=NGSPICE only_toplevel=true 
+C {lab_wire.sym} -1040 470 0 0 {name=p45 sig_type=std_logic lab=Vcm}
+C {capa.sym} -1130 360 3 1 {name=C6
+m=1
+value=\{C1\}
+footprint=1206
+device="ceramic capacitor"}
+C {lab_wire.sym} -1300 310 0 0 {name=p46 sig_type=std_logic lab=phi1}
+C {lab_wire.sym} -1300 330 0 0 {name=p47 sig_type=std_logic lab=trip}
+C {lab_wire.sym} -1300 410 0 0 {name=p48 sig_type=std_logic lab=phi2}
+C {lab_wire.sym} -1300 430 0 0 {name=p49 sig_type=std_logic lab=trip}
+C {lab_wire.sym} -1070 410 0 0 {name=p50 sig_type=std_logic lab=phi1}
+C {lab_wire.sym} -1070 430 0 0 {name=p51 sig_type=std_logic lab=trip}
+C {lab_wire.sym} -1070 330 0 0 {name=p52 sig_type=std_logic lab=trip}
+C {lab_wire.sym} -1070 310 0 0 {name=p53 sig_type=std_logic lab=phi2}
+C {lab_wire.sym} -830 520 0 0 {name=p54 sig_type=std_logic lab=Vfb}
+C {lab_wire.sym} 428 200 0 1 {name=p55 sig_type=std_logic lab=Vdd}
+C {launcher.sym} -110 620 0 0 {name=h2
+descr="simulate" 
+tclcommand="xschem save; xschem netlist; xschem simulate"}
+C {lab_wire.sym} 420 430 0 0 {name=p56 sig_type=std_logic lab=phi1}
+C {lab_wire.sym} 660 260 0 0 {name=p57 sig_type=std_logic lab=Vdd}
+C {gnd.sym} 670 350 0 0 {name=l1 lab=GND}
+C {opin.sym} 740 310 0 0 {name=p59 lab=out}
+C {003_Ideal_Circuits/ideal_opamp.sym} -740 250 0 0 {name=x7}
+C {003_Ideal_Circuits/ideal_comparator.sym} 420 310 0 0 {name=x8}
+C {003_Ideal_Circuits/ideal_inverter.sym} 670 310 0 0 {name=x9}
+C {lab_wire.sym} 620 280 0 0 {name=p60 sig_type=std_logic lab=Comp}
+C {switch_ngspice.sym} -1240 410 0 0 {name=S12 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+C {003_Ideal_Circuits/ideal_inverter.sym} -230 520 2 0 {name=x10}
+C {lab_wire.sym} -230 470 0 0 {name=p58 sig_type=std_logic lab=Vref}
+C {gnd.sym} -230 570 0 0 {name=l2 lab=GND}
+C {003_Ideal_Circuits/ideal_opamp.sym} 120 280 0 0 {name=x11}
+C {capa.sym} 170 170 3 0 {name=C7
+m=1
+value=\{C2\}
+footprint=1206
+device="ceramic capacitor"}
+C {lab_wire.sym} 10 370 0 0 {name=p61 sig_type=std_logic lab=Vcm}
+C {code_shown.sym} -1618 -549 0 0 {name=NGSPICE only_toplevel=true 
 value="
-.param temp=27 Etrip=0.5 Vref=3 Vdd=3 Vcm=Vdd/2 C1=0.25p C2=1p
+.param temp=27 Etrip=0.5 Vref=3 Vdd=3 Vcm=Vdd/2 C1=83f C2='12*C1'
 .option method=gear reltol=1e-4 sparse 
 
 .control
-save V(Vin) V(Vint) V(out)
+save V(Vin) V(Vint) V(out) V(Comp) V(phi1) V(phi2) V(diff)
 tran 10n 5m
-plot vin out
+plot vin vint out comp ylimit -10 10
+plot vin diff xlimit 0 10US
+plot phi1 phi2 xlimit 0 10US
 set wr_singlescale
 set wr_vecnames
 wrdata tb_ideal_dsm1.csv vin out

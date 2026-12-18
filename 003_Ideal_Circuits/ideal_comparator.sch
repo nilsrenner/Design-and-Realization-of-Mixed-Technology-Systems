@@ -62,7 +62,7 @@ C {gnd.sym} 380 40 0 0 {name=l4 lab=GND}
 C {vsource.sym} 480 0 0 0 {name=B1 value="V=\{v(hold)>0?v(Vdd):0\}" 
 savecurrent=false}
 C {gnd.sym} 480 40 0 0 {name=l5 lab=GND}
-C {vcvs.sym} 120 -170 0 0 {name=Etp value=0.5}
+C {vcvs.sym} 120 -170 0 0 {name=Etp value=\{Etrip\}}
 C {gnd.sym} 120 -130 0 0 {name=l6 lab=GND}
 C {ipin.sym} -140 -20 0 0 {name=p3 lab=Vinp}
 C {ipin.sym} -140 20 0 0 {name=p4 lab=Vinn}

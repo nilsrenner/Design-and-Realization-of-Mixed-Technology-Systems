@@ -7,7 +7,6 @@ S {
 F {}
 E {}
 L 4 -1040 360 -1020 360 {}
-L 4 -1020 280 -1020 440 {}
 B 5 -1022.5 357.5 -1017.5 362.5 {name=vout dir=out}
 N -270 250 -150 250 {lab=#net1}
 N -150 250 -150 300 {lab=#net1}
@@ -35,13 +34,9 @@ N -900 -70 -900 -60 {lab=Vref}
 N -1010 -80 -1000 -80 {lab=trip}
 N -1000 -80 -1000 -70 {lab=trip}
 N -1060 -60 -1040 -60 {lab=Vdd}
-N -370 -250 -300 -250 {lab=phi2}
-N -370 -190 -300 -190 {lab=phi1}
-N -450 -160 -450 -140 {lab=GND}
 N -1240 360 -1240 380 {lab=#net3}
 N -1020 340 -1020 360 {lab=#net4}
 N -1020 360 -1020 380 {lab=#net4}
-N -1020 220 -1020 280 {lab=diff}
 N -860 220 -820 220 {lab=diff}
 N -860 140 -720 140 {lab=diff}
 N -860 140 -860 220 {lab=diff}
@@ -59,7 +54,6 @@ N -1240 250 -1240 280 {lab=Vin}
 N -890 280 -820 280 {lab=Vcm}
 N 300 340 340 340 {lab=Vcm}
 N -1020 440 -1020 470 {lab=Vcm}
-N -1040 470 -1020 470 {lab=Vcm}
 N -1300 310 -1280 310 {lab=phi1}
 N -1300 330 -1280 330 {lab=trip}
 N -1300 410 -1280 410 {lab=phi2}
@@ -85,16 +79,21 @@ N -660 140 -600 140 {lab=Vint}
 N -600 140 -600 250 {lab=Vint}
 N -640 250 -600 250 {lab=Vint}
 N -390 360 -390 520 {lab=Vfb}
-N -230 550 -230 570 {lab=GND}
-N -230 470 -230 490 {lab=Vref}
-N -30 250 40 250 {lab=#net6}
-N 40 170 40 250 {lab=#net6}
-N 40 170 140 170 {lab=#net6}
+N -30 250 40 250 {lab=diff2}
+N 40 170 40 250 {lab=diff2}
+N 40 170 140 170 {lab=diff2}
 N 10 310 10 370 {lab=Vcm}
 N 10 310 40 310 {lab=Vcm}
 N -200 520 580 520 {lab=Comp}
 N 580 310 580 520 {lab=Comp}
 N 520 310 580 310 {lab=Comp}
+N -1020 220 -1020 280 {lab=diff}
+N -230 550 -230 580 {lab=Vref}
+N -230 460 -230 490 {lab=GND}
+N -230 460 -200 460 {lab=GND}
+N -280 -170 -230 -170 {lab=phi1}
+N -280 -230 -230 -230 {lab=phi2}
+N -360 -140 -360 -130 {lab=GND}
 C {bindkeys_cheatsheet.sym} -260 -500 0 0 {}
 C {title.sym} -1260 740 0 0 {name=Top Level Testbench author="Albinger, Renner"}
 C {capa.sym} -300 250 3 0 {name=C3
@@ -103,16 +102,16 @@ value=\{C1\}
 footprint=1206
 device="ceramic capacitor"}
 C {switch_ngspice.sym} -530 250 3 0 {name=S5 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
 C {switch_ngspice.sym} -60 250 3 0 {name=S6 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
 C {switch_ngspice.sym} -390 330 0 0 {name=S7 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
 C {switch_ngspice.sym} -150 330 0 0 {name=S8 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
 C {vsource.sym} -1180 -30 0 0 {name=Vin1 
 *value= "PULSE(0 3 0NS 2NS 2NS 5US 10US)"
-value="SINE(1.5 3 1k)" 
+value="SINE(0.75 0.25 1k)" 
 savecurrent=false}
 C {vsource.sym} -900 -30 0 0 {name=Vref value=\{Vref\} savecurrent=false}
 C {vsource.sym} -790 -30 0 0 {name=Vdd value=\{Vdd\} savecurrent=false}
@@ -128,7 +127,6 @@ C {lab_wire.sym} -1010 -80 0 0 {name=p19 sig_type=std_logic lab=trip}
 C {lab_wire.sym} -910 -70 0 0 {name=p21 sig_type=std_logic lab=Vref}
 C {lab_wire.sym} -800 -70 0 0 {name=p22 sig_type=std_logic lab=Vdd}
 C {lab_wire.sym} -710 -70 0 0 {name=p23 sig_type=std_logic lab=Vcm}
-C {lab_wire.sym} -300 -250 2 0 {name=p25 sig_type=std_logic lab=phi2}
 C {lab_wire.sym} -1060 -60 0 0 {name=p26 sig_type=std_logic lab=Vdd}
 C {lab_pin.sym} -40 290 3 0 {name=p14 sig_type=std_logic lab=trip
 
@@ -150,16 +148,6 @@ C {lab_pin.sym} -60 290 3 0 {name=p27 sig_type=std_logic lab=phi2
 }
 C {lab_pin.sym} -430 330 0 0 {name=p28 sig_type=std_logic lab=phi2
 }
-C {003_Ideal_Circuits/clock_tree_v1.sym} -450 -220 0 0 {name=x1}
-C {lab_wire.sym} -300 -190 2 0 {name=p24 sig_type=std_logic lab=phi1}
-C {gnd.sym} -450 -140 0 0 {name=l3 lab=GND}
-C {lab_wire.sym} -150 390 0 0 {name=p35 sig_type=std_logic lab=Vcm}
-C {switch_ngspice.sym} -1240 310 0 0 {name=S9 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
-C {switch_ngspice.sym} -1020 310 0 0 {name=S10 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
-C {switch_ngspice.sym} -1020 410 0 0 {name=S11 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
 C {capa.sym} -690 140 3 1 {name=C5
 m=1
 value=\{C2\}
@@ -171,7 +159,6 @@ C {lab_wire.sym} -890 280 0 0 {name=p42 sig_type=std_logic lab=Vcm}
 C {lab_wire.sym} -600 140 1 0 {name=p43 sig_type=std_logic lab=Vint}
 C {lab_wire.sym} 300 340 0 0 {name=p44 sig_type=std_logic lab=Vcm
 }
-C {lab_wire.sym} -1040 470 0 0 {name=p45 sig_type=std_logic lab=Vcm}
 C {capa.sym} -1130 360 3 1 {name=C6
 m=1
 value=\{C1\}
@@ -198,11 +185,9 @@ C {003_Ideal_Circuits/ideal_opamp.sym} -740 250 0 0 {name=x7}
 C {003_Ideal_Circuits/ideal_comparator.sym} 420 310 0 0 {name=x8}
 C {003_Ideal_Circuits/ideal_inverter.sym} 670 310 0 0 {name=x9}
 C {lab_wire.sym} 620 280 0 0 {name=p60 sig_type=std_logic lab=Comp}
-C {switch_ngspice.sym} -1240 410 0 0 {name=S12 model=SW1
-device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100M )"}
 C {003_Ideal_Circuits/ideal_inverter.sym} -230 520 2 0 {name=x10}
-C {lab_wire.sym} -230 470 0 0 {name=p58 sig_type=std_logic lab=Vref}
-C {gnd.sym} -230 570 0 0 {name=l2 lab=GND}
+C {lab_wire.sym} -230 580 0 0 {name=p58 sig_type=std_logic lab=Vref}
+C {gnd.sym} -200 460 0 0 {name=l2 lab=GND}
 C {003_Ideal_Circuits/ideal_opamp.sym} 120 280 0 0 {name=x11}
 C {capa.sym} 170 170 3 0 {name=C7
 m=1
@@ -210,17 +195,20 @@ value=\{C2\}
 footprint=1206
 device="ceramic capacitor"}
 C {lab_wire.sym} 10 370 0 0 {name=p61 sig_type=std_logic lab=Vcm}
-C {code_shown.sym} -1618 -549 0 0 {name=NGSPICE only_toplevel=true 
+C {lab_wire.sym} -150 390 0 0 {name=p1 sig_type=std_logic lab=Vcm}
+C {lab_wire.sym} -1020 470 0 0 {name=p2 sig_type=std_logic lab=Vcm}
+C {code_shown.sym} -1638 -549 0 0 {name=NGSPICE only_toplevel=true 
 value="
-.param temp=27 Etrip=0.5 Vref=3 Vdd=3 Vcm=Vdd/2 C1=83f C2='12*C1'
+.param temp=27 Etrip=0.5 Vref=3 Vdd=3 Vcm=Vdd/2 C1=1pf C2='12*C1'
 .option method=gear reltol=1e-4 sparse 
 
 .control
-save V(Vin) V(Vint) V(out) V(Comp) V(phi1) V(phi2) V(diff)
+save V(Vin) V(Vint) V(out) V(Comp) V(phi1) V(phi2) V(diff2) V(trip) V(vfb)
 tran 10n 5m
-plot vin vint out comp ylimit -10 10
-plot vin diff xlimit 0 10US
+plot vin vint out comp diff2 xlimit 0 1MS
+plot vin diff xlimit 0 1MS
 plot phi1 phi2 xlimit 0 10US
+plot comp vfb xlimit 0 10US
 set wr_singlescale
 set wr_vecnames
 wrdata tb_ideal_dsm1.csv vin out
@@ -231,3 +219,16 @@ fft V(out)
 plot db(mag(V(out))) xlimit 10 100k ylimit -80 10
 .endc
 " }
+C {switch_ngspice.sym} -1240 310 0 0 {name=S4 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
+C {switch_ngspice.sym} -1020 310 0 0 {name=S1 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
+C {switch_ngspice.sym} -1020 410 0 0 {name=S2 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
+C {switch_ngspice.sym} -1240 410 0 0 {name=S3 model=SW1
+device_model=".MODEL SW1 SW( VT=0.5 VH=0 RON=0.1 ROFF=100G )"}
+C {lab_wire.sym} -230 -170 0 0 {name=p24 sig_type=std_logic lab=phi1}
+C {lab_wire.sym} -230 -230 0 0 {name=p25 sig_type=std_logic lab=phi2}
+C {lab_wire.sym} 10 250 0 0 {name=p3 sig_type=std_logic lab=diff2}
+C {003_Ideal_Circuits/clock_tree_v1.sym} -360 -200 0 0 {name=x1}
+C {gnd.sym} -360 -130 0 0 {name=l5 lab=GND}
